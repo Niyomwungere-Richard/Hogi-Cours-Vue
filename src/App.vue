@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import MOnComposant from './components/MonComposant.vue';
+import MOnComposant from './components/MonComposant.vue'
 </script>
 
 <template>
