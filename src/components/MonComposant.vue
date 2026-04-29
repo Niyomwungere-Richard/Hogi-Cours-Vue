@@ -1,44 +1,77 @@
-<template>
+<!-- <template lang="pug">
+<h1>Bienvenue dans Mon Cours Sur Vue.Js</h1>
 
-    <h2>Message depuis Mon Composant</h2>
+<button @:click.once="func">Clique Ici </button>
 
-     <p> {{ message.toUpperCase()}} </p> 
-    <p> {{ message }} </p> 
-    <p> Mon nom est : {{ name }} </p>
-    <p> Mes prénoms sont : {{ prenoms }} </p>
-    <p> J'ai {{ age }} ans </p>
-    <p> Ma profession est : <span v-html="profession"></span> </p>
-    <p> Voila le resultat de ma fonction :{{calc(5,5)}}</p>
-    <p> Fonction de concatenation :{{ func() }}</p>
+<div @:click ="func">
+
+<button @:click.stop="func">Cliquer Encore (stop) </button>
+
+</div>
+<form @:submit.prevent="onSumit">
+    <label for="text">Texte :</label>
+    <input type="text" id="text" name="text">
+    <button type="submit">Envoyer</button>    
+</form>
+
+<button @:click.capture="func">Cliquer ici</button>
+<button @:click.self="func">Cliquer ici(Self)</button>
+<button @:click.passive="func">Scroll</button>
 
 </template>
-
 <script>
-export default {
-    data() {
-        return {
-            message: "Bonjour, je suis un message depuis Mon Composant!",
-            name: "Richard Niyomwungere",
-            prenoms: "Programmeur",
-            age: 30,
-          
-        } 
-    },
-    methods:{
-        calc(a,b) {
-            return a * b;
-            
-        },
-        func() {
 
-            return this.name + " " + this.prenoms;
-            
+export default{
+    methods: {
+        func(){
+            console.log('Hello Richard');
+        },
+        onSumit() {
+            console.log('Formulaire soumis'); 
         }
-        }
+   },
 }
+
+
+</script>
+
+
+<style>
+
+</style> -->
+
+
+
+<!-- Utilisation des v-Model -->
+ <template >
+
+    //- <input type="text" id="text" v-model="valeur" >
+    //- <p>{{valeur}}</p>
+
+    <h2 class="text-blue">Coucou depuis le Composant </h2>
+
+  
+</template>
+
+<script >
+
+// import { ref } from "vue"
+// const valeur = ref('') 
+export default{
+    methods:{
+        SommeFunc() {
+            alert('Fonction du composant enfant Appele');
+            
+         }
+    },
+}
+
 </script>
 
 <style>
 
 
+p{
+    font-size:3rem;
+}
 </style>
